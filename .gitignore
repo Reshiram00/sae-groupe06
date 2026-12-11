@@ -219,3 +219,4 @@ __marimo__/
 *correction*
 *.csv
 !references/*.csv
+.DS_Store
